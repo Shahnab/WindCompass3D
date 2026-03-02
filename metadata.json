@@ -1,0 +1,5 @@
+{
+  "name": "Windcompass",
+  "description": "A 3D visualization of sales data using a compass metaphor.",
+  "requestFramePermissions": []
+}
